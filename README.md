@@ -12,7 +12,7 @@ The analysis also explores production history, operating temperatures, machine-l
 
 ## Dataset
 
-The database `manufacturing_sql_data` contains three tables:
+The database `manufacturing_sql_data.sql` contains three tables:
 
 | Table | Description | Rows |
 | --- | --- | ---: |
@@ -54,14 +54,14 @@ Rates are calculated from machine-level totals rather than by averaging individu
 ## Repository files
 
 - `README.md`- project context, methods, and findings (this file) 
-- `manufacturing_sql_data` - creates and populates the synthetic practice database; **rerunning resets this practice database**
-- `manufacturing_analysis.sql` - my completed SQL revision exercises and final KPI query 
+- `manufacturing_sql_data.sql` - creates and populates the synthetic practice database; **rerunning resets this practice database**
+- `manufacturing_analysis-SQL.sql` - my completed SQL revision exercises and final KPI query 
 
 ## How to run
 
-1. Open `manufacturing_sql_data` in MySQL Workbench and execute it to create the practice database. **Do not rerun it if you want to preserve changes to that database.**
-2. Open `manufacturing_analysis.sql` in a new SQL editor tab.
-3. Connect to MySQL and select the `manufacturing_sql_data` schema, or add `USE manufacturing_sql_data;` at the beginning of the analysis script.
+1. Open `manufacturing_sql_data.sql` in MySQL Workbench and execute it to create the practice database. **Do not rerun it if you want to preserve changes to that database.**
+2. Open `manufacturing_analysis-SQL.sql` in a new SQL editor tab.
+3. Connect to MySQL and select the `manufacturing_sql_data.sql` schema, or add `USE manufacturing_sql_data;` at the beginning of the analysis script.
 4. Execute the queries individually to explore the results.
 
 ## What I learned
